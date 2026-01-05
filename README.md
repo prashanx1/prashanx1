@@ -34,10 +34,20 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=prashanx1&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## 🚀 Featured Projects
 
----
-[![](https://visitcount.itsvg.in/api?id=prashanx1&icon=0&color=0)](https://visitcount.itsvg.in)
+🔹 **Florista – Full Stack Website**  
+A complete full-stack web application with frontend, backend, and database integration.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+🔹 **Face Recognition System**  
+Built using Python and OpenCV for real-time face detection and recognition.
+
+🔹 **AI Chatbot**  
+An intelligent chatbot developed using Python, focusing on automation and user interaction.
+
+🔹 **Netflix UI Clone**  
+A responsive frontend clone inspired by Netflix using HTML, CSS, and JavaScript.
+
+🔹 **Spotify Frontend Clone**  
+A modern music-app UI clone focusing on clean design and smooth user experience.
+
